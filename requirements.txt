@@ -1,0 +1,2 @@
+# excel_autoformat.py 依赖（Excel 自动排版，非破坏式）
+openpyxl>=3.0
